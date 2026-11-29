@@ -2,6 +2,15 @@
 
 All notable changes to **Antigravity Quota Monitor — Ultimate Cockpit & Dashboard** are documented in this file.
 
+## [2.0.67] - 2026-11-29
+- Without Antigravity data, a choice made in the dashboard or the side panel (for example picking Claude Code for the Auto-Starter) now shows at once. Before, it was saved but the card kept the old state until it was opened again.
+- Auto-Starter: a start that was missed while the editor was closed now also starts Codex and Claude Code when the editor opens. Before, they could be reported "not ready" before they had been read, and no new try was made that day.
+- Auto-Starter: after a start by hand, the phone message now names the time of that start, not the scheduled time.
+- Auto-Starter: the success messages no longer say "agy reported success" (also shown when only Codex or Claude Code had been started). They say that the start succeeded, in all 37 languages.
+- A weekly limit without a reset time now reads "No reset time" instead of "Resets in No reset time".
+- Arabic: the countdown of the Codex, Claude Code, Grok and Antigravity status bar items keeps its days and hours together.
+- Danish and Hindi: the Auto-Starter heading in the Pro dialog is translated.
+
 ## [2.0.66] - 2026-11-25
 - "Quota reset (100%)" is announced only after a real refill. Antigravity's Gemini reading moves between 99 % and 100 % while it is in use; each return to 100 % used to send a notification (also to the phone), up to eight in a morning. Now a refill counts only when the limit had dropped at least 5 points.
 - Windows: Codex, Claude Code and the Grok CLI installed with npm (codex.cmd, claude.cmd, grok.cmd) are read again. Before, they were found but could not be started, so their cards said the program failed to start.
