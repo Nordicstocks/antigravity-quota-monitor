@@ -45,7 +45,7 @@
 
 - **Google Antigravity IDE:** `G: 87% 🟩🟩🟩🟩⬜ ↻3h 52m (19:52) | C: 64% 🟨🟨🟨⬜⬜ ↻3h 50m (19:50) ⏳42m`
 - **Antigravity CLI (`agy` CLI) & Terminal (`zsh`, `Starship`, `tmux`):** `~/.antigravity-quota/status.json`
-- **AI Models:** Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5.
+- **AI Models:** Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Claude Opus 5.5, Claude Sonnet 5.5.
 
 ---
 

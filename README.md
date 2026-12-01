@@ -2,7 +2,7 @@
 
 <a id="top"></a>
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/en-hero.png" width="900" alt="Antigravity quota in the status bar with the hover open: 5-hour and weekly limits for each model" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/en-hero.png" width="900" alt="Antigravity quota in the status bar with the hover open: 5-hour and weekly limits for each model" />
 
 **See how much Antigravity quota is left, before a limit stops your work.**
 
@@ -77,11 +77,11 @@ Your license key is in the purchase email and on Polar's confirmation page. Past
 
 **One dashboard for every limit.** Each model has a gauge, its 5-hour and weekly limits, and with Pro its reset time and forecast. Drag the cards into your own order, and hide the ones you do not use.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/en-overview-night.png" width="900" alt="Antigravity quota dashboard in the night theme: model cards with 5-hour and weekly limits, reset time and forecast" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/en-overview-night.png" width="900" alt="Antigravity quota dashboard in the night theme: model cards with 5-hour and weekly limits, reset time and forecast" />
 
 **See where your quota goes (Pro).** The heatmap shows your busiest hours. The per-project view estimates which project uses the most quota.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/en-analytics-night.png" width="900" alt="Antigravity quota analytics: usage heatmap by day and hour, and estimated quota use per project" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/en-analytics-night.png" width="900" alt="Antigravity quota analytics: usage heatmap by day and hour, and estimated quota use per project" />
 
 **Also included.** A visual weekly report and CSV or JSON export (Pro). A status file for your terminal prompt (Pro). A second-monitor view in your browser (Pro). A cleaner for old conversation files: it lists folders in `~/.gemini/antigravity/brain` with no changes in the last 7 days and moves them to the system Trash (Recycle Bin on Windows) only if you confirm. `code_tracker/` is only measured, never cleaned.
 
@@ -153,7 +153,7 @@ Dedicated listings: [日本語版](https://open-vsx.org/extension/Nordicstocks/a
 
 **Help:** [User Guide](https://github.com/Nordicstocks/antigravity-quota-monitor/blob/main/USER-GUIDE.md) · [Report a problem](https://github.com/Nordicstocks/antigravity-quota-monitor/issues) · [Changelog](https://github.com/Nordicstocks/antigravity-quota-monitor/blob/main/CHANGELOG.md)
 
-![Version](https://img.shields.io/badge/release-v2.0.67-6D5EF3?style=flat-square)
+![Version](https://img.shields.io/badge/release-v2.0.68-6D5EF3?style=flat-square)
 
 *Google Antigravity, Gemini, Claude, Claude Code, Codex, ChatGPT and Grok belong to their respective owners.*
 
@@ -165,7 +165,7 @@ Dedicated listings: [日本語版](https://open-vsx.org/extension/Nordicstocks/a
 
 ## Eesti
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/et-hero.png" width="900" alt="Antigravity kvoot olekuribal ja avatud hüpikaken: iga mudeli 5 tunni limiit ja nädalalimiit" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/et-hero.png" width="900" alt="Antigravity kvoot olekuribal ja avatud hüpikaken: iga mudeli 5 tunni limiit ja nädalalimiit" />
 
 **Kui palju Antigravity kvooti on alles? Näed seda enne, kui limiit töö seisma paneb.**
 
@@ -214,11 +214,11 @@ Litsentsivõtme saad pärast ostu e-kirjaga, see on ka Polari kinnituslehel. Pro
 
 **Kõik limiidid ühes ülevaates.** Igal mudelil on oma mõõdik, 5 tunni limiit ja nädalalimiit, Pro-versioonis ka uuenemisaeg ja prognoos. Lohista kaardid endale sobivasse järjekorda ja peida need, mida ei kasuta.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/et-overview-night.png" width="900" alt="Antigravity kvoodi graafiline ülevaade tumedas teemas: mudelikaardid 5 tunni limiidi ja nädalalimiidiga, uuenemisaeg ja prognoos" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/et-overview-night.png" width="900" alt="Antigravity kvoodi graafiline ülevaade tumedas teemas: mudelikaardid 5 tunni limiidi ja nädalalimiidiga, uuenemisaeg ja prognoos" />
 
 **Kuhu kvoot kulub (Pro).** Soojuskaart näitab sinu kõige tihedamaid töötunde. Projektide vaatest näed ligikaudu, milline projekt kulutab kvooti kõige rohkem.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/et-analytics-night.png" width="900" alt="Antigravity kvoodi analüütika: kvoodikasutuse soojuskaart päevade ja tundide järgi ning hinnanguline kasutus projektide kaupa" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/et-analytics-night.png" width="900" alt="Antigravity kvoodi analüütika: kvoodikasutuse soojuskaart päevade ja tundide järgi ning hinnanguline kasutus projektide kaupa" />
 
 **Veel kaasas.** Graafiline nädalaaruanne ning eksport CSV- või JSON-failina (Pro). Olekufail terminali käsurea jaoks (Pro). Graafiline ülevaade brauseris teise ekraani jaoks (Pro). Vanade vestlusfailide koristamine: laiendus loetleb kaustas `~/.gemini/antigravity/brain` need alamkaustad, kus viimase 7 päeva jooksul pole midagi muutunud, ja viib need süsteemi prügikasti ainult siis, kui kinnitad. Kausta `code_tracker/` laiendus ainult mõõdab ega korista kunagi.
 
@@ -290,7 +290,7 @@ Antigravity kvoodinumbrid tulevad sinu arvutis töötavast Antigravity keeleserv
 
 ## Deutsch
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/de-hero.png" width="900" alt="Antigravity-Kontingent in der Statusleiste mit geöffnetem Pop-up: 5-Stunden- und Wochenlimit für jedes Modell" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/de-hero.png" width="900" alt="Antigravity-Kontingent in der Statusleiste mit geöffnetem Pop-up: 5-Stunden- und Wochenlimit für jedes Modell" />
 
 **Wie viel Antigravity-Kontingent bleibt dir noch? Du siehst es, bevor ein Limit deine Arbeit unterbricht.**
 
@@ -339,11 +339,11 @@ Deinen Lizenzschlüssel findest du in der Bestätigungs-E-Mail und auf der Best�
 
 **Ein Dashboard für alle Limits.** Für jedes Modell siehst du eine Füllstandsanzeige, das 5-Stunden- und das Wochenlimit, mit Pro auch den Reset-Zeitpunkt und die Prognose. Ordne die Karten per Drag-and-drop nach Belieben an und blende aus, was du nicht brauchst.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/de-overview-night.png" width="900" alt="Antigravity-Kontingent-Dashboard im Nachtmodus: Modellkarten mit 5-Stunden- und Wochenlimit, Reset-Zeitpunkt und Prognose" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/de-overview-night.png" width="900" alt="Antigravity-Kontingent-Dashboard im Nachtmodus: Modellkarten mit 5-Stunden- und Wochenlimit, Reset-Zeitpunkt und Prognose" />
 
 **Wohin dein Kontingent fließt (Pro).** Die Heatmap zeigt, zu welchen Uhrzeiten dein Verbrauch am höchsten ist. Die Projektansicht zeigt, welches Projekt schätzungsweise am meisten Kontingent verbraucht.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/de-analytics-night.png" width="900" alt="Analyse des Antigravity-Kontingents: Nutzungs-Heatmap nach Tag und Uhrzeit und geschätzter Kontingentverbrauch pro Projekt" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/de-analytics-night.png" width="900" alt="Analyse des Antigravity-Kontingents: Nutzungs-Heatmap nach Tag und Uhrzeit und geschätzter Kontingentverbrauch pro Projekt" />
 
 **Außerdem dabei.** Ein grafischer Wochenbericht und ein Export als CSV oder JSON (Pro). Eine Statusdatei für deinen Terminal-Prompt (Pro). Eine Browseransicht für den zweiten Monitor (Pro). Die Bereinigung alter Chat-Dateien listet die Ordner in `~/.gemini/antigravity/brain` auf, in denen sich in den letzten 7 Tagen nichts geändert hat, und verschiebt sie nur nach deiner Bestätigung in den Papierkorb des Systems. Von `code_tracker/` wird nur die Größe ermittelt, der Ordner wird nie bereinigt.
 
@@ -415,7 +415,7 @@ Die Kontingentwerte von Antigravity stammen von deinem lokalen Antigravity-Sprac
 
 ## 日本語
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ja-hero.png" width="900" alt="ステータスバーのAntigravityクォータ残量と、カーソルを合わせて開いたポップアップ：モデルごとの5時間制限と週間制限" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ja-hero.png" width="900" alt="ステータスバーのAntigravityクォータ残量と、カーソルを合わせて開いたポップアップ：モデルごとの5時間制限と週間制限" />
 
 **制限で作業が止まる前に、Antigravityのクォータ残量を把握できます。**
 
@@ -464,11 +464,11 @@ WindowsとmacOSに対応しています。クォータは、お使いのコン�
 
 **すべての制限を1つのダッシュボードで。** 各モデルのカードには、残量バーと、5時間枠・週間枠の残量が並び、Proではリセット時刻とクォータ切れの予測も加わります。カードはドラッグで好きな順に並べ替えられ、使わないものは非表示にできます。
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ja-overview-night.png" width="900" alt="ダークテーマのAntigravityクォータダッシュボード：モデルごとのカードに、5時間制限と週間制限、リセット時刻、クォータ切れの予測が並ぶ画面" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ja-overview-night.png" width="900" alt="ダークテーマのAntigravityクォータダッシュボード：モデルごとのカードに、5時間制限と週間制限、リセット時刻、クォータ切れの予測が並ぶ画面" />
 
 **クォータの消費傾向がわかります（Pro）。** 使用が最も多い時間帯は、ヒートマップで確認できます。プロジェクト別の表示では、どのプロジェクトで最も多くクォータを消費しているかを推定します。
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ja-analytics-night.png" width="900" alt="Antigravityクォータの分析画面：曜日・時間帯別の使用量ヒートマップと、プロジェクト別の推定使用量" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ja-analytics-night.png" width="900" alt="Antigravityクォータの分析画面：曜日・時間帯別の使用量ヒートマップと、プロジェクト別の推定使用量" />
 
 **その他の機能：** グラフ付きの週次レポートと、CSVまたはJSONでのエクスポート（Pro）。ターミナルのプロンプトに使えるステータスファイル（Pro）。サブモニター用のブラウザ表示（Pro）。古い会話ファイルのクリーナーは、`~/.gemini/antigravity/brain`内で過去7日間変更のないフォルダーを一覧にし、確認のうえ実行した場合に限り、ゴミ箱に移動します。`code_tracker/`は容量を測るだけで、整理の対象にはなりません。
 
@@ -540,7 +540,7 @@ Google Antigravity、Gemini、Claude、Claude Code、Codex、ChatGPT、Grokの�
 
 ## 简体中文
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/zh-hero.png" width="900" alt="状态栏中的 Antigravity 配额，以及鼠标悬停时显示的弹窗：每个模型的 5 小时限额和每周限额" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/zh-hero.png" width="900" alt="状态栏中的 Antigravity 配额，以及鼠标悬停时显示的弹窗：每个模型的 5 小时限额和每周限额" />
 
 **在被限额卡住之前，先看清 Antigravity 还剩多少配额。**
 
@@ -589,11 +589,11 @@ Google Antigravity、Gemini、Claude、Claude Code、Codex、ChatGPT、Grokの�
 
 **一个仪表板，看清所有限额**。每个模型都有自己的配额条，并显示 5 小时限额和每周限额；开通 Pro 后，还会显示重置时间和预计耗尽时间。卡片可以拖动排序，用不到的可以隐藏。
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/zh-overview-night.png" width="900" alt="夜间主题下的 Antigravity 配额仪表板：模型卡片显示 5 小时限额、每周限额、重置时间和预计耗尽时间" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/zh-overview-night.png" width="900" alt="夜间主题下的 Antigravity 配额仪表板：模型卡片显示 5 小时限额、每周限额、重置时间和预计耗尽时间" />
 
 **弄清配额都花在了哪里（Pro）**。热力图显示你哪些时段用得最多，按项目统计的视图可以估算出哪个项目最耗配额。
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/zh-analytics-night.png" width="900" alt="Antigravity 配额分析：按星期几和小时统计的用量热力图，以及各项目的估算配额用量" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/zh-analytics-night.png" width="900" alt="Antigravity 配额分析：按星期几和小时统计的用量热力图，以及各项目的估算配额用量" />
 
 **此外**：可视化周报、CSV 或 JSON 导出（Pro），可供命令行提示符读取的状态文件（Pro），可放到第二块显示器上的浏览器视图（Pro）。插件还能清理旧对话文件：它会列出 `~/.gemini/antigravity/brain` 中最近 7 天没有改动的文件夹，只有你确认之后，才会把它们移到系统废纸篓（Windows 上是回收站）。`code_tracker/` 只统计大小，从不清理。
 
@@ -665,7 +665,7 @@ Antigravity 的配额数据来自本机 `127.0.0.1` 上的 Antigravity 语言服
 
 ## 한국어
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ko-hero.png" width="900" alt="상태 표시줄의 Antigravity 할당량과 열린 팝업: 모델별 5시간 한도와 주간 한도" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ko-hero.png" width="900" alt="상태 표시줄의 Antigravity 할당량과 열린 팝업: 모델별 5시간 한도와 주간 한도" />
 
 **한도에 걸려 작업이 멈추기 전에, Antigravity 할당량이 얼마나 남았는지 확인하세요.**
 
@@ -714,11 +714,11 @@ Windows와 macOS에서 작동합니다. 할당량은 본인 컴퓨터의 Antigra
 
 **모든 한도를 대시보드 하나에서.** 모델마다 게이지와 5시간 한도, 주간 한도가 표시되고, Pro에서는 초기화 시각과 예측도 함께 볼 수 있습니다. 카드는 끌어서 원하는 순서로 배치하고, 쓰지 않는 카드는 숨길 수 있습니다.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ko-overview-night.png" width="900" alt="다크 테마의 Antigravity 할당량 대시보드: 5시간 한도와 주간 한도, 초기화 시각, 예측이 표시된 모델 카드" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ko-overview-night.png" width="900" alt="다크 테마의 Antigravity 할당량 대시보드: 5시간 한도와 주간 한도, 초기화 시각, 예측이 표시된 모델 카드" />
 
 **할당량이 어디에 쓰이는지 보여 줍니다(Pro).** 히트맵에서는 사용량이 가장 많은 시간대를 볼 수 있고, 프로젝트별 보기에서는 어느 프로젝트가 할당량을 가장 많이 사용하는지 추정할 수 있습니다.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/ko-analytics-night.png" width="900" alt="Antigravity 할당량 분석: 요일과 시간대별 사용량 히트맵, 프로젝트별 추정 사용량" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/ko-analytics-night.png" width="900" alt="Antigravity 할당량 분석: 요일과 시간대별 사용량 히트맵, 프로젝트별 추정 사용량" />
 
 **그 밖의 기능.** 차트로 보는 주간 보고서와 CSV·JSON 내보내기(Pro), 터미널 프롬프트용 상태 파일(Pro), 브라우저에서 여는 보조 모니터용 화면(Pro)도 있습니다. 오래된 대화 파일 정리 기능은 `~/.gemini/antigravity/brain`에서 최근 7일 동안 변경이 없는 폴더를 나열하고, 사용자가 확인한 경우에만 시스템 휴지통으로 옮깁니다. `code_tracker/`는 크기만 측정하며 정리하지 않습니다.
 
@@ -790,7 +790,7 @@ Antigravity 할당량 수치는 `127.0.0.1`에서 실행되는 로컬 Antigravit
 
 ## Español
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/es-hero.png" width="900" alt="Cuota de Antigravity en la barra de estado con la ventana emergente abierta: límites de 5 horas y semanales de cada modelo" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/es-hero.png" width="900" alt="Cuota de Antigravity en la barra de estado con la ventana emergente abierta: límites de 5 horas y semanales de cada modelo" />
 
 **Comprueba cuánta cuota de Antigravity te queda antes de llegar a un límite y quedarte a medias.**
 
@@ -839,11 +839,11 @@ Tu clave de licencia está en el correo que recibes al comprar y en la página d
 
 **Un solo panel para todos los límites.** Para cada modelo verás un medidor, el límite de 5 horas, el límite semanal y, con Pro, la hora de restablecimiento y el pronóstico. Arrastra las tarjetas para ordenarlas a tu gusto y oculta las que no uses.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/es-overview-night.png" width="900" alt="Panel de cuota de Antigravity en modo noche: tarjetas de modelos con límites de 5 horas y semanales, hora de restablecimiento y pronóstico" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/es-overview-night.png" width="900" alt="Panel de cuota de Antigravity en modo noche: tarjetas de modelos con límites de 5 horas y semanales, hora de restablecimiento y pronóstico" />
 
 **Mira en qué se te va la cuota (Pro).** El mapa de calor muestra tus horas de mayor uso. La vista por proyecto estima cuál consume más cuota.
 
-<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ec3335174dfa99658daf884895033b84acdfb782/images/store/es-analytics-night.png" width="900" alt="Analítica de la cuota de Antigravity: mapa de calor del uso por día y hora, y uso estimado de la cuota por proyecto" />
+<img src="https://raw.githubusercontent.com/Nordicstocks/antigravity-quota-monitor/ab7d635354a909256158c1ee19a6701ef742040c/images/store/es-analytics-night.png" width="900" alt="Analítica de la cuota de Antigravity: mapa de calor del uso por día y hora, y uso estimado de la cuota por proyecto" />
 
 **Además:** un informe semanal con gráficos y exportación a CSV o JSON (Pro); un archivo de estado para el terminal (Pro); una vista en el navegador para un segundo monitor (Pro); y un limpiador de conversaciones antiguas: muestra las carpetas de `~/.gemini/antigravity/brain` que llevan 7 días sin cambios y, solo si lo confirmas, las mueve a la Papelera del sistema (Papelera de reciclaje en Windows). La extensión solo calcula el tamaño de la carpeta `code_tracker/`; nunca la limpia.
 

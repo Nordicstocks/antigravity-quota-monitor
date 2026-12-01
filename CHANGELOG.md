@@ -2,6 +2,14 @@
 
 All notable changes to **Antigravity Quota Monitor — Ultimate Cockpit & Dashboard** are documented in this file.
 
+## [2.0.68] - 2026-12-01
+- Antigravity no longer offers Gemini 3.8 Flash and Gemini 4 Argon (01.12.2026). The extension shows the models Antigravity lists today (Gemini 4 Neon, Carbon, Hydrogen and the Claude models), as before.
+- Auto-Starter: when Antigravity's model list cannot be read, the start now uses a Gemini model that still exists (gemini-4-neon-low). Before, it asked for Gemini 3.8 Flash and the start failed.
+- Model Switch Assist no longer suggests a model Antigravity does not list. The "fallback model" setting is now empty by default (it used to be Gemini 3.8 Flash).
+- Claude Code: when Claude Code is signed out, its card asks you to sign in again with newer Claude Code versions (they word the signed-out answer differently). Before, it said "no limits".
+- Windows: reading which programs run waits up to 15 seconds on a busy computer, and a deferred redraw of the dashboard also works before Antigravity data has arrived.
+- Store pages: the model list and the pictures show the current Gemini models.
+
 ## [2.0.67] - 2026-11-29
 - Without Antigravity data, a choice made in the dashboard or the side panel (for example picking Claude Code for the Auto-Starter) now shows at once. Before, it was saved but the card kept the old state until it was opened again.
 - Auto-Starter: a start that was missed while the editor was closed now also starts Codex and Claude Code when the editor opens. Before, they could be reported "not ready" before they had been read, and no new try was made that day.

@@ -2,7 +2,7 @@
   "name": "antigravity-quota-monitor",
   "displayName": "%displayName%",
   "description": "%description%",
-  "version": "2.0.67",
+  "version": "2.0.68",
   "publisher": "Nordicstocks",
   "license": "SEE LICENSE IN LICENSE",
   "qna": "https://github.com/Nordicstocks/antigravity-quota-monitor/issues",
@@ -337,7 +337,7 @@
         },
         "antigravityQuota.fallbackTargetModel": {
           "type": "string",
-          "default": "Gemini 3.8 Flash",
+          "default": "",
           "description": "%config.fallbackTargetModel%"
         },
         "antigravityQuota.forecastWarnMinutes": {
